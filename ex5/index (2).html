@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+
+    <style>
+    body { font-family: Arial; background-color: #f0f8ff; text-align: center; }
+    h1 { color: #2c3e50; }
+    p { font-size: 18px; }
+
+    a {
+        text-decoration: none;
+        color: white;
+        background-color: #3498db;
+        padding: 8px 15px;
+        margin: 5px;
+        border-radius: 5px;
+    }
+
+    a:hover { background-color: #2c3e50; }
+
+    /* Calculator Box */
+    .calculator {
+        margin: 30px auto;
+        width: 220px;
+        background: white;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px gray;
+        display: none; /* hidden initially */
+    }
+
+    input {
+        width: 100%;
+        height: 40px;
+        margin-bottom: 10px;
+        text-align: right;
+        font-size: 18px;
+    }
+
+    button {
+        width: 45px;
+        height: 40px;
+        margin: 3px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    </style>
+
+    <script>
+    function showCalc() {
+        let calc = document.getElementById("calc");
+        calc.style.display = (calc.style.display === "none") ? "block" : "none";
+    }
+
+    function insert(val) {
+        document.getElementById("result").value += val;
+    }
+
+    function calculate() {
+        let x = document.getElementById("result").value;
+        document.getElementById("result").value = eval(x);
+    }
+
+    function clearScreen() {
+        document.getElementById("result").value = "";
+    }
+    </script>
+
+</head>
+
+<body>
+
+<h1>Welcome to My Website</h1>
+<p>Hello! I'm Ashrith 👋</p>
+<p>This is my personal website.</p>
+
+<!-- MENU -->
+<br>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="hobbies.html">Hobbies</a>
+<a href="contact.html">Contact</a>
+
+<!-- Calculator Menu Button -->
+<br><br>
+<a href="#" onclick="showCalc()">Calculator</a>
+
+<!-- Calculator -->
+<div class="calculator" id="calc">
+
+    <input type="text" id="result">
+
+    <br>
+
+    <button onclick="insert('7')">7</button>
+    <button onclick="insert('8')">8</button>
+    <button onclick="insert('9')">9</button>
+    <button onclick="insert('/')">/</button>
+
+    <br>
+
+    <button onclick="insert('4')">4</button>
+    <button onclick="insert('5')">5</button>
+    <button onclick="insert('6')">6</button>
+    <button onclick="insert('*')">*</button>
+
+    <br>
+
+    <button onclick="insert('1')">1</button>
+    <button onclick="insert('2')">2</button>
+    <button onclick="insert('3')">3</button>
+    <button onclick="insert('-')">-</button>
+
+    <br>
+
+    <button onclick="insert('0')">0</button>
+    <button onclick="insert('.')">.</button>
+    <button onclick="calculate()">=</button>
+    <button onclick="insert('+')">+</button>
+
+    <br>
+
+    <button onclick="clearScreen()" style="width: 190px; background: red; color:white;">C</button>
+
+</div>
+
+</body>
+</html>

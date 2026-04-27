@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Store</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial;
+    }
+
+    body {
+        background: #f4f4f4;
+    }
+
+    header {
+        background: #222;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+
+    nav {
+        background: #444;
+        display: flex;
+        justify-content: center;
+        padding: 10px;
+    }
+
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: yellow;
+    }
+
+    .hero {
+        background: url('https://images.unsplash.com/photo-1607082349566-187342175e2f') no-repeat center;
+        background-size: cover;
+        color: white;
+        text-align: center;
+        padding: 80px 20px;
+    }
+
+    .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+        padding: 30px;
+    }
+
+    .card {
+        background: white;
+        padding: 15px;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+    }
+
+    .card img {
+        width: 100%;
+        height: 180px;
+        border-radius: 10px;
+        object-fit: cover;
+    }
+
+    .price {
+        color: green;
+        font-weight: bold;
+        margin: 10px 0;
+    }
+
+    button {
+        padding: 10px;
+        border: none;
+        background: #007bff;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #0056b3;
+    }
+
+    footer {
+        background: #222;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Elite Store</h1>
+    <p>Best Online Shopping Website</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Offers</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Big Sale is Live 🔥</h2>
+    <p>Up to 50% OFF on all products</p>
+</section>
+
+<section class="products">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+        <h3>Smartphone</h3>
+        <p class="price">₹15,000</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1580894908361-967195033215">
+        <h3>Headphones</h3>
+        <p class="price">₹2,500</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8">
+        <h3>Laptop</h3>
+        <p class="price">₹55,000</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+        <h3>Watch</h3>
+        <p class="price">₹1,999</p>
+        <button>Buy Now</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Elite Store | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

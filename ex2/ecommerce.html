@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Store</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial;
+    }
+
+    body {
+        background: #f4f4f4;
+    }
+
+    header {
+        background: #222;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+
+    nav {
+        background: #444;
+        display: flex;
+        justify-content: center;
+        padding: 10px;
+    }
+
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: yellow;
+    }
+
+    .hero {
+        background: url('https://images.unsplash.com/photo-1607082349566-187342175e2f') no-repeat center;
+        background-size: cover;
+        color: white;
+        text-align: center;
+        padding: 80px 20px;
+    }
+
+    .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+        padding: 30px;
+    }
+
+    .card {
+        background: white;
+        padding: 15px;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+        width: 100%;
+        height: 180px;
+        border-radius: 10px;
+        object-fit: cover;
+    }
+
+    .price {
+        color: green;
+        font-weight: bold;
+        margin: 10px 0;
+    }
+
+    button {
+        padding: 10px;
+        border: none;
+        background: #007bff;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    footer {
+        background: #222;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .form-section {
+        padding: 30px;
+        text-align: center;
+    }
+
+    .form-section input {
+        padding: 10px;
+        width: 250px;
+        margin: 5px;
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Elite Store</h1>
+    <p>Best Online Shopping Website</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Offers</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Big Sale is Live 🔥</h2>
+    <p>Up to 50% OFF on all products</p>
+</section>
+
+<!-- Forms -->
+<section class="form-section">
+
+    <h2>Registration Form</h2>
+    <form onsubmit="return validateRegister()">
+        <input type="text" id="name" placeholder="Enter Name"><br>
+        <input type="email" id="email" placeholder="Enter Email"><br>
+        <input type="password" id="password" placeholder="Enter Password"><br>
+        <input type="password" id="confirmPassword" placeholder="Confirm Password"><br>
+        <button type="submit">Register</button>
+    </form>
+
+    <br><br>
+
+    <h2>Login Form</h2>
+    <form onsubmit="return validateLogin()">
+        <input type="email" id="loginEmail" placeholder="Enter Email"><br>
+        <input type="password" id="loginPassword" placeholder="Enter Password"><br>
+        <button type="submit">Login</button>
+    </form>
+
+</section>
+
+<section class="products">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+        <h3>Smartphone</h3>
+        <p class="price">₹15,000</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1580894908361-967195033215">
+        <h3>Headphones</h3>
+        <p class="price">₹2,500</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8">
+        <h3>Laptop</h3>
+        <p class="price">₹55,000</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+        <h3>Watch</h3>
+        <p class="price">₹1,999</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad">
+        <h3>Shoes</h3>
+        <p class="price">₹3,499</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb">
+        <h3>Backpack</h3>
+        <p class="price">₹1,299</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1593032465175-481ac7f401a0">
+        <h3>Camera</h3>
+        <p class="price">₹25,000</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04">
+        <h3>Gaming Mouse</h3>
+        <p class="price">₹1,499</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db">
+        <h3>Bluetooth Speaker</h3>
+        <p class="price">₹2,999</p>
+        <button>Buy Now</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Elite Store</p>
+</footer>
+
+<!-- External JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
